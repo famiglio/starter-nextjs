@@ -1,36 +1,92 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# starter-nextjs
 
-## Getting Started
+Starter template for Next.js apps, set up with the
+[Famiglio](https://github.com/famiglio/spellbook) toolchain.
 
-First, run the development server:
+## What you get
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+- **Next.js**: the App Router in `src/app/`, with React 19 and TypeScript,
+  type-checked with the `@famiglio/typescript-config` presets.
+- **Linting**: ESLint with the `nextjs` configuration of
+  `@famiglio/eslint-plugin`, Prettier with `@famiglio/prettier-config`, and
+  spell checking with CSpell.
+- **Tests**: Vitest and React Testing Library in jsdom, with V8 coverage
+  reports.
+- **Commits**: Conventional Commits, checked by Commitlint. Write commit
+  messages with the czg prompt.
+- **Git hooks**: Lefthook fixes and checks the staged files before each commit,
+  and checks the commit message.
+
+## Requirements
+
+- Node.js 26 or later (see `.nvmrc`)
+- pnpm 12
+
+## Use this template
+
+1. Select **Use this template** on GitHub, or clone the repository.
+2. In `package.json`, change `name`, `description`, `homepage`, `bugs`,
+   `repository` and `author`.
+3. Replace the repository, app name and contact email in the documentation
+   and in this README. This command lists every file that still mentions them:
+
+   ```sh
+   grep -rlE 'famiglio/starter-nextjs|starter-nextjs|info@dcdavidev\.me' \
+     README.md docs .github
+   ```
+
+4. On GitHub, turn on **Private vulnerability reporting** (Settings → Advanced
+   Security), which [`docs/SECURITY.md`](./docs/SECURITY.md) points to, and
+   install the [Renovate app](https://github.com/apps/renovate).
+5. Install the dependencies. This also installs the Git hooks:
+
+   ```sh
+   pnpm install
+   ```
+
+6. Start the development server and open <http://localhost:3000>:
+
+   ```sh
+   pnpm dev
+   ```
+
+7. Write your pages in `src/app/` and your tests in `tests/`.
+
+## Scripts
+
+| Script               | What it does                                           |
+| -------------------- | ------------------------------------------------------ |
+| `pnpm dev`           | Start the development server.                          |
+| `pnpm build`         | Build the app for production.                          |
+| `pnpm start`         | Serve the production build.                            |
+| `pnpm test`          | Run the tests once.                                    |
+| `pnpm test:watch`    | Run the tests in watch mode.                           |
+| `pnpm test:coverage` | Run the tests and write a coverage report.             |
+| `pnpm lint`          | Check spelling, lint rules, formatting and types.      |
+| `pnpm lint:fix`      | Fix lint and formatting problems, then check the rest. |
+| `pnpm fmt`           | Format all files with Prettier.                        |
+| `pnpm commit`        | Write a Conventional Commits message with czg.         |
+
+## Project layout
+
+```text
+.
+├── .config/           CSpell and Lefthook configuration
+├── public/            Static files
+├── src/app/           App Router pages, layouts and styles
+├── tests/             Vitest tests and their tsconfig.json
+├── next.config.ts     Next.js configuration
+├── tsconfig.json      Type checking
+└── vitest.config.ts   Test and coverage configuration
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Contributing
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Read the [contributing guide](./docs/CONTRIBUTING.md) before you open a pull
+request, and follow the [code of conduct](./docs/CODE_OF_CONDUCT.md). Report
+vulnerabilities privately, as described in the
+[security policy](./docs/SECURITY.md).
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## License
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+[MIT](./LICENSE)
