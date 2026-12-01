@@ -1,0 +1,45 @@
+allowedDeprecatedVersions:
+  mvdan-sh: 0.10.1
+
+allowBuilds:
+  lefthook: true
+
+catalog:
+  '@commitlint/cli': ^21.3.0
+  '@commitlint/config-conventional': ^21.3.0
+  '@famiglio/commitlint-config': ^1.1.1
+  '@famiglio/cspell-config': ^1.1.1
+  '@famiglio/cz-config': ^1.1.1
+  '@famiglio/editorconfig': ^1.1.1
+  '@famiglio/eslint-plugin': ^1.1.1
+  '@famiglio/prettier-config': ^1.1.1
+  '@famiglio/typescript-config': ^1.1.1
+  '@famiglio/vscode-config': ^1.1.1
+  '@types/node': ^26.6.11
+  '@types/react': ^19
+  '@types/react-dom': ^19
+  '@typescript/native': npm:typescript@7.1.0-beta
+  cspell: ^10.6.0
+  czg: ^1.14.1
+  eslint: ^10.16.0
+  lefthook: ^2.2.4
+  next: 16.4.6
+  prettier: ^3.10.1
+  react: 19.3.1
+  react-dom: 19.3.1
+  typescript: npm:@typescript/typescript6@^6.0.2
+
+minimumReleaseAgeExclude:
+  - '@famiglio/eslint-plugin@1.1.1'
+  - '@famiglio/shared-spells@1.1.1'
+  - '@famiglio/cspell-config@1.1.1'
+  - '@famiglio/vscode-config@1.1.1'
+  - '@famiglio/editorconfig@1.1.1'
+  - '@famiglio/prettier-config@1.1.1'
+  - '@famiglio/commitlint-config@1.1.1'
+  - '@famiglio/cz-config@1.1.1'
+  - '@famiglio/typescript-config@1.1.1'
+
+publicHoistPattern:
+  - '*prettier-plugin-*'
+  - '@prettier/plugin-*'
