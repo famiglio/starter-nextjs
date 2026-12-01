@@ -7,4 +7,5 @@ Closes #
 ## Checklist
 
 - [ ] The title follows Conventional Commits, for example `feat: add a page`.
-- [ ] `pnpm lint` and `pnpm build` pass.
+- [ ] `pnpm lint`, `pnpm test` and `pnpm build` pass.
+- [ ] Tests cover the change.

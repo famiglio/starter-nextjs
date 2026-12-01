@@ -1,0 +1,15 @@
+{
+  "extends": [
+    "@famiglio/typescript-config/check/nextjs.json",
+    "@famiglio/typescript-config/test/vitest.json"
+  ],
+  "compilerOptions": {
+    // CSS Modules are typed with an index signature: allow `styles.page`.
+    "noPropertyAccessFromIndexSignature": false,
+    "paths": {
+      "@/*": ["../src/*"]
+    }
+  },
+  // next-env.d.ts declares the types of CSS Modules and images.
+  "include": ["../next-env.d.ts", "./**/*"]
+}

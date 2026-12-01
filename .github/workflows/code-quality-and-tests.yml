@@ -1,4 +1,4 @@
-name: Code Quality and Build
+name: Code Quality, Tests, and Build
 
 on:
   pull_request:
@@ -19,7 +19,7 @@ env:
 
 jobs:
   check:
-    name: lint · format · types · build
+    name: lint · format · types · test · build
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -61,3 +61,6 @@ jobs:
 
       - name: Types
         run: pnpm lint:types
+
+      - name: Test
+        run: pnpm test

@@ -3,6 +3,14 @@
   "version": "0.1.0",
   "private": true,
   "description": "Starter template for Next.js apps with the Famiglio toolchain: ESLint, Prettier, CSpell, Commitlint and Lefthook",
+  "homepage": "https://github.com/famiglio/starter-nextjs#readme",
+  "bugs": {
+    "url": "https://github.com/famiglio/starter-nextjs/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/famiglio/starter-nextjs.git"
+  },
   "license": "MIT",
   "author": {
     "name": "Davide Di Criscito",
@@ -19,11 +27,14 @@
     "lint": "pnpm run lint:spelling && pnpm run lint:workspace && pnpm run fmt:check && pnpm run lint:types",
     "lint:fix": "pnpm run lint:spelling && pnpm run lint:workspace:fix && pnpm run fmt && pnpm run lint:types",
     "lint:spelling": "cspell --no-progress --no-summary --validate-directives --show-suggestions .",
-    "lint:types": "next typegen && tsc -p tsconfig.json",
+    "lint:types": "next typegen && tsc -p tsconfig.json && tsc -p tests",
     "lint:workspace": "eslint --no-warn-ignored .",
     "lint:workspace:fix": "eslint --no-warn-ignored --fix .",
     "prepare": "lefthook install",
-    "start": "next start"
+    "start": "next start",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "test:watch": "vitest"
   },
   "dependencies": {
     "next": "catalog:",
@@ -41,16 +52,22 @@
     "@famiglio/prettier-config": "catalog:",
     "@famiglio/typescript-config": "catalog:",
     "@famiglio/vscode-config": "catalog:",
+    "@testing-library/dom": "catalog:",
+    "@testing-library/react": "catalog:",
     "@types/node": "catalog:",
     "@types/react": "catalog:",
     "@types/react-dom": "catalog:",
     "@typescript/native": "catalog:",
+    "@vitejs/plugin-react": "catalog:",
+    "@vitest/coverage-v8": "catalog:",
     "cspell": "catalog:",
     "czg": "catalog:",
     "eslint": "catalog:",
+    "jsdom": "catalog:",
     "lefthook": "catalog:",
     "prettier": "catalog:",
-    "typescript": "catalog:"
+    "typescript": "catalog:",
+    "vitest": "catalog:"
   },
   "packageManager": "pnpm@12.25.1",
   "engines": {
