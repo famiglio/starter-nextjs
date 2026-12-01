@@ -50,6 +50,7 @@
     "@famiglio/editorconfig": "catalog:",
     "@famiglio/eslint-plugin": "catalog:",
     "@famiglio/prettier-config": "catalog:",
+    "@famiglio/sbx": "catalog:",
     "@famiglio/typescript-config": "catalog:",
     "@famiglio/vscode-config": "catalog:",
     "@testing-library/dom": "catalog:",

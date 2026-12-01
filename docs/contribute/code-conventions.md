@@ -14,7 +14,7 @@ This guide describes the code rules of starter-nextjs. Most rules are enforced a
 
 - Import Node.js built-in modules with the `node:` prefix, for example `node:fs` and `node:path`.
 - Import packages with bare specifiers declared in `package.json`. Do not use URL imports (`https://...`), or `npm:` and `jsr:` specifiers in the source code.
-- Read CSS Modules classes with dot notation, for example `styles.page`. `tsconfig.json` turns off `noPropertyAccessFromIndexSignature` for this.
+- Read CSS Modules classes with dot notation, for example `styles.page`. The `check/nextjs.json` preset of `@famiglio/typescript-config` turns off `noPropertyAccessFromIndexSignature` for this.
 - Use `import type` for imports that are only types (`verbatimModuleSyntax`).
 - Do not use TypeScript-only runtime syntax such as `enum` and `namespace` (`erasableSyntaxOnly`). Use `as const` objects and arrays instead.
 - With `exactOptionalPropertyTypes`, leave out an optional property instead of setting it to `undefined`.

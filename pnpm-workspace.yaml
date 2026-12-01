@@ -7,14 +7,15 @@ allowBuilds:
 catalog:
   '@commitlint/cli': ^21.3.0
   '@commitlint/config-conventional': ^21.3.0
-  '@famiglio/commitlint-config': ^1.1.1
-  '@famiglio/cspell-config': ^1.1.1
-  '@famiglio/cz-config': ^1.1.1
-  '@famiglio/editorconfig': ^1.1.1
-  '@famiglio/eslint-plugin': ^1.1.1
-  '@famiglio/prettier-config': ^1.1.1
-  '@famiglio/typescript-config': ^1.1.1
-  '@famiglio/vscode-config': ^1.1.1
+  '@famiglio/commitlint-config': ^2.0.0
+  '@famiglio/cspell-config': ^2.0.0
+  '@famiglio/cz-config': ^2.0.0
+  '@famiglio/editorconfig': ^2.0.0
+  '@famiglio/eslint-plugin': ^2.0.0
+  '@famiglio/prettier-config': ^2.0.0
+  '@famiglio/sbx': ^2.0.0
+  '@famiglio/typescript-config': ^2.0.0
+  '@famiglio/vscode-config': ^2.0.0
   '@testing-library/dom': ^10.4.2
   '@testing-library/react': ^16.3.3
   '@types/node': ^26.6.11
@@ -36,15 +37,18 @@ catalog:
   vitest: ^5.1.2
 
 minimumReleaseAgeExclude:
-  - '@famiglio/eslint-plugin@1.1.1'
-  - '@famiglio/shared-spells@1.1.1'
-  - '@famiglio/cspell-config@1.1.1'
-  - '@famiglio/vscode-config@1.1.1'
-  - '@famiglio/editorconfig@1.1.1'
-  - '@famiglio/prettier-config@1.1.1'
-  - '@famiglio/commitlint-config@1.1.1'
-  - '@famiglio/cz-config@1.1.1'
-  - '@famiglio/typescript-config@1.1.1'
+  - '@famiglio/commitlint-config@2.0.0'
+  - '@famiglio/cspell-config@2.0.0'
+  - '@famiglio/cz-config@2.0.0'
+  - '@famiglio/editorconfig@2.0.0'
+  - '@famiglio/eslint-plugin@2.0.0'
+  - '@famiglio/eslint-plugin-vuoto@2.0.0'
+  - '@famiglio/prettier-config@2.0.0'
+  - '@famiglio/sbx@2.0.0'
+  - '@famiglio/shared-spells@2.0.0'
+  - '@famiglio/typescript-config@2.0.0'
+  - '@famiglio/vscode-config@2.0.0'
+  - '@famiglio/vuoto@2.0.0'
 
 publicHoistPattern:
   - '*prettier-plugin-*'

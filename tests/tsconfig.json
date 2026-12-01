@@ -4,8 +4,8 @@
     "@famiglio/typescript-config/test/vitest.json"
   ],
   "compilerOptions": {
-    // CSS Modules are typed with an index signature: allow `styles.page`.
-    "noPropertyAccessFromIndexSignature": false,
+    // The preset maps `@/*` to the `src` folder next to this file: point it to
+    // the app.
     "paths": {
       "@/*": ["../src/*"]
     }
